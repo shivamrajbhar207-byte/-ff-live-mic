@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "878527498028",
+    "project_id": "ff-live-mic-e4e4a",
+    "storage_bucket": "ff-live-mic-e4e4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878527498028:android:421ea0e2c9f3947f010e89",
+        "android_client_info": {
+          "package_name": "com.fflivemic.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "878527498028-1287ulth9rte3m4e4jbepbmcb37275r9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fflivemic.app",
+            "certificate_hash": "f274d87cf45ac0416df0aff56fcc54b99f1b2eb4"
+          }
+        },
+        {
+          "client_id": "878527498028-gkgdt4aa8o98sqrrk7k1p1i0pj0jb44l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1pj6Fe_lM7EFs7e7Ar40Z5RIFT1CDP2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "878527498028-gkgdt4aa8o98sqrrk7k1p1i0pj0jb44l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
